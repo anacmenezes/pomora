@@ -70,3 +70,11 @@ class PlanningGraphState(TypedDict, total=False):
     assistente_output: AssistenteOutput
 
     revisora_output: RevisoraOutput
+
+    # --------------------------------------------------------
+    # CONTEXTO E RASTREABILIDADE DO RAG
+    # --------------------------------------------------------
+
+    rag_documents_retrieved: int
+
+    rag_sources: list[dict[str, Any]]
