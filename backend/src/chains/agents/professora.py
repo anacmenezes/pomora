@@ -21,6 +21,16 @@ def criar_cadeia_professora():
                 SOLICITAÇÃO DO USUÁRIO:
                 {user_request}
 
+                CONTEXTO RECUPERADO PELO RAG:
+                {contexto_rag}
+
+                Use o contexto recuperado como material de referência complementar.
+                Priorize informações pertinentes à solicitação, adapte as propostas
+                à faixa etária e ao contexto informado e não copie trechos literalmente.
+                O contexto não substitui seu julgamento pedagógico. Se não houver
+                conteúdo relevante, elabore o planejamento com base na solicitação,
+                sem inventar referências ou afirmar que consultou fontes.
+
                 Sua responsabilidade é criar diretamente as atividades
                 pedagógicas dos cinco dias da semana. Não planeje buscas,
                 pesquisas ou tarefas para outro agente.
@@ -100,6 +110,7 @@ def _montar_mensagem_correcao(erro: ValidationError) -> str:
 
 def gerar_planejamento_pedagogico(
     entrada: ProfessoraInput,
+    contexto_rag: str = "",
 ) -> ProfessoraOutput:
     """
     Recebe uma solicitação validada e produz o planejamento semanal completo.
@@ -112,6 +123,7 @@ def gerar_planejamento_pedagogico(
 
     dados = {
         "user_request": entrada.user_request.model_dump_json(indent=2),
+        "contexto_rag": contexto_rag or "Nenhum trecho relevante foi recuperado.",
         "correcao_validacao": "Nenhuma correção necessária na primeira tentativa.",
     }
 
@@ -146,6 +158,7 @@ def gerar_planejamento_pedagogico(
 
 def gerar_estrategia_pedagogica(
     entrada: ProfessoraInput,
+    contexto_rag: str = "",
 ) -> ProfessoraOutput:
     """
     Compatibilidade temporária com o nome usado pela orquestração anterior.
