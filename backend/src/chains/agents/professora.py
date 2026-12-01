@@ -167,4 +167,4 @@ def gerar_estrategia_pedagogica(
     estratégia pedagógica para alimentar a antiga Pesquisadora.
     """
 
-    return gerar_planejamento_pedagogico(entrada)
+    return gerar_planejamento_pedagogico(entrada, contexto_rag=contexto_rag)
