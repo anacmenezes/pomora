@@ -23,6 +23,7 @@ from ...chains.agents.revisora import (
 )
 
 from .planning_state import PlanningGraphState
+from ...rag.pipeline import retrieve_with_sources
 
 
 # ============================================================
@@ -101,8 +102,8 @@ def executar_professora(
     """
     Executa a agente Professora.
 
-    Recebe UserRequest e produz ProfessoraOutput
-    com o planejamento pedagógico completo dos cinco dias.
+    Recebe UserRequest, recupera referências pedagógicas no FAISS e produz
+    ProfessoraOutput com o planejamento completo dos cinco dias.
     """
 
     user_request = state.get("user_request")
@@ -115,14 +116,32 @@ def executar_professora(
     if not isinstance(user_request, UserRequest):
         user_request = UserRequest.model_validate(user_request)
 
+    consulta_rag = (
+        f"Tema: {user_request.tema_semana}. "
+        f"Objetivo de aprendizagem: {user_request.objetivo_aprendizagem}. "
+        f"Etapa escolar: {user_request.escolaridade}. "
+        f"Turma: {user_request.ano_serie}. "
+        "Busque fundamentos, estratégias, atividades e adaptações pedagógicas pertinentes."
+    )
+
+    recuperacao = retrieve_with_sources(consulta_rag)
+    contexto_rag = recuperacao.get("context", "")
+    fontes_rag = recuperacao.get("sources", [])
+    quantidade_trechos = int(recuperacao.get("documents_retrieved", 0))
+
     entrada = ProfessoraInput(
         user_request=user_request
     )
 
-    resultado = gerar_planejamento_pedagogico(entrada)
+    resultado = gerar_planejamento_pedagogico(
+        entrada,
+        contexto_rag=contexto_rag,
+    )
 
     return {
         "professora_output": resultado,
+        "rag_documents_retrieved": quantidade_trechos,
+        "rag_sources": fontes_rag,
     }
 
 
