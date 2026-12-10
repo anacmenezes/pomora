@@ -24,6 +24,7 @@ from ...chains.agents.revisora import (
 
 from .planning_state import PlanningGraphState
 from ...rag.pipeline import retrieve_with_sources
+from ...core.exceptions import mapear_excecoes
 
 
 # ============================================================
@@ -96,6 +97,7 @@ def validar_solicitacao_confirmada(
 # EXECUCAO DA PROFESSORA
 # ============================================================
 
+@mapear_excecoes("planning.professora")
 def executar_professora(
     state: PlanningGraphState,
 ) -> dict[str, Any]:
@@ -149,6 +151,7 @@ def executar_professora(
 # EXECUCAO DO ASSISTENTE
 # ============================================================
 
+@mapear_excecoes("planning.assistente")
 def executar_assistente(
     state: PlanningGraphState,
 ) -> dict[str, Any]:
@@ -189,6 +192,7 @@ def executar_assistente(
 # EXECUCAO DA REVISORA
 # ============================================================
 
+@mapear_excecoes("planning.revisora")
 def executar_revisora(
     state: PlanningGraphState,
 ) -> dict[str, Any]:
