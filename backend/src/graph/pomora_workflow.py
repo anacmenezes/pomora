@@ -5,6 +5,7 @@ from pydantic import BaseModel
 
 from .workflow import intake_graph
 from .planning.planning_workflow import planning_graph
+from ..core.exceptions import mapear_excecoes
 
 
 # ============================================================
@@ -26,6 +27,7 @@ def serializar_resultado(valor: Any) -> Any:
 # PROCESSAMENTO INTEGRADO DO POMORA
 # ============================================================
 
+@mapear_excecoes("pomora.workflow", workflow=True)
 def processar_mensagem_pomora(
     mensagem: str,
     thread_id: str,
