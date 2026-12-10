@@ -8,6 +8,7 @@ from ..schemas.agent_outputs import MarciaInput
 from ..schemas.intake import IntakeDraft
 from ..schemas.request import Idioma, UserRequest
 from .state import IntakeGraphState
+from ..core.exceptions import mapear_excecoes
 
 
 # ============================================================
@@ -61,6 +62,7 @@ def obter_intake_draft(
 # PROCESSAMENTO DA MENSAGEM DO USUARIO
 # ============================================================
 
+@mapear_excecoes("intake.marcia")
 def processar_mensagem_usuario(
     state: IntakeGraphState,
 ) -> dict[str, Any]:
