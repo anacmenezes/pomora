@@ -5,7 +5,7 @@ from pydantic import BaseModel
 
 from .workflow import intake_graph
 from .planning.planning_workflow import planning_graph
-from ..core.exceptions import mapear_excecoes
+from ..core.exceptions import InputValidationError, mapear_excecoes
 
 
 # ============================================================
@@ -57,10 +57,18 @@ def processar_mensagem_pomora(
     """
 
     if not mensagem or not mensagem.strip():
-        raise ValueError("A mensagem do usuário não pode estar vazia.")
+        raise InputValidationError(
+            "A mensagem do usuário não pode estar vazia.",
+            code="EMPTY_MESSAGE",
+            component="intake",
+        )
 
     if not thread_id or not thread_id.strip():
-        raise ValueError("O thread_id é obrigatório.")
+        raise InputValidationError(
+            "O identificador da conversa é obrigatório.",
+            code="MISSING_THREAD_ID",
+            component="intake",
+        )
 
     # --------------------------------------------------------
     # 1. EXECUCAO DO GRAFO DA MARCIA
