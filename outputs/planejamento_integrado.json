@@ -1,392 +1,399 @@
 {
   "contexto": {
     "escolaridade": "educacao_infantil",
-    "ano_serie": "4 anos",
+    "ano_serie": "Pré-escola",
     "modalidade": "coletiva",
     "quantidade_criancas": 10,
     "necessidades_adaptacoes": null,
-    "tema_semana": "Animais",
-    "objetivo_aprendizagem": "desenvolver a coordenação motora fina e ampla por meio de atividades lúdicas",
-    "preferencias_materiais": [
-      "materiais recicláveis",
-      "papel",
-      "papelão"
-    ],
+    "tema_semana": "Cores e formas geométricas",
+    "objetivo_aprendizagem": "Desenvolver o reconhecimento das cores e formas geométricas, estimular a coordenação motora, a criatividade, a percepção visual e a interação social por meio de atividades lúdicas.",
+    "preferencias_materiais": [],
     "restricoes_materiais": [],
     "idioma": "pt-BR",
     "curriculo_regiao": "BR"
   },
-  "apresentacao": "Nesta semana, as crianças da turma de 4 anos irão explorar o tema \"Animais\" através de atividades lúdicas que visam desenvolver a coordenação motora fina e ampla. As experiências foram organizadas para promover a criatividade, a socialização e a consciência ambiental, utilizando materiais recicláveis, papel e papelão. Ao longo dos cinco dias, as crianças participarão de atividades que vão desde a exploração sensorial até a construção de habitats para os animais criados, culminando em uma apresentação dos trabalhos realizados.",
-  "objetivo_geral": "Desenvolver a coordenação motora fina e ampla das crianças por meio de atividades lúdicas relacionadas ao tema 'Animais'.",
+  "apresentacao": "Este planejamento semanal é voltado para a turma da Pré-escola e tem como tema \"Cores e formas geométricas\". O objetivo é desenvolver o reconhecimento das cores e formas geométricas, estimulando a coordenação motora, a criatividade, a percepção visual e a interação social por meio de atividades lúdicas. As experiências estão organizadas ao longo de cinco dias, cada um com atividades que promovem a exploração e a aprendizagem de forma integrada e divertida.",
+  "objetivo_geral": "Desenvolver o reconhecimento das cores e formas geométricas, estimulando a coordenação motora, a criatividade, a percepção visual e a interação social por meio de atividades lúdicas.",
   "objetivos_especificos": [
-    "Estimular a coordenação motora fina através da manipulação de materiais recicláveis.",
-    "Promover a coordenação motora ampla por meio de movimentos corporais imitando animais.",
-    "Desenvolver a criatividade e a expressão corporal ao criar animais com papel e papelão.",
-    "Fomentar a socialização e o trabalho em equipe durante as atividades em grupo.",
-    "Estimular a observação e a curiosidade sobre os animais e seus habitats."
+    "Reconhecer e nomear diferentes cores e formas geométricas.",
+    "Estimular a coordenação motora fina através de atividades de colagem e desenho.",
+    "Promover a interação social e o trabalho em grupo durante as atividades.",
+    "Desenvolver a percepção visual ao observar e classificar objetos por cores e formas.",
+    "Estimular a criatividade por meio da criação de composições artísticas."
   ],
-  "justificativa_pedagogica": "A proposta de trabalhar com o tema 'Animais' é pertinente para a faixa etária de 4 anos, pois as crianças nessa idade têm grande interesse por animais e suas características. As atividades lúdicas favorecem o desenvolvimento da coordenação motora, essencial para a autonomia e a exploração do ambiente. Além disso, o uso de materiais recicláveis promove a consciência ambiental e a criatividade.",
-  "progressao_semanal": "A semana inicia com a exploração sensorial e a sensibilização das crianças para o tema 'Animais', através da observação e manipulação de materiais recicláveis. No segundo dia, as crianças experimentam a criação de animais, desenvolvendo a coordenação motora fina. O terceiro dia foca na expressão corporal, onde as crianças imitam os movimentos dos animais. No quarto dia, as atividades são realizadas em grupo, promovendo a socialização e o trabalho em equipe. Por fim, o quinto dia integra as aprendizagens da semana com uma atividade prática que envolve a construção de um habitat para os animais criados, consolidando o conhecimento adquirido.",
+  "justificativa_pedagogica": "A proposta de trabalhar com cores e formas geométricas é pertinente para a Educação Infantil, pois permite que as crianças explorem e reconheçam elementos do seu cotidiano de forma lúdica. As atividades foram planejadas para promover o desenvolvimento motor, a criatividade e a interação social, fundamentais nesta faixa etária.",
+  "progressao_semanal": "A semana inicia com uma atividade de colagem que permite a exploração de cores e formas, seguida por uma atividade de movimento que integra as formas geométricas em brincadeiras. No terceiro dia, as crianças criam suas próprias formas, estimulando a criatividade. O quarto dia é dedicado à exploração sensorial, onde as crianças observam e classificam objetos. Por fim, a semana se encerra com uma atividade de mural coletivo, onde as crianças compartilham suas produções e experiências, consolidando o aprendizado.",
   "vocabulario_semana": [
-    "animais",
-    "coordenação motora",
-    "recicláveis",
-    "papel",
-    "papelão",
-    "habitat",
-    "imitar",
-    "movimento",
-    "criação",
-    "expressão"
+    "Cores",
+    "Formas geométricas",
+    "Colagem",
+    "Criatividade",
+    "Classificação",
+    "Texturas",
+    "Movimento",
+    "Interação social"
   ],
   "materiais_gerais": [
-    "materiais recicláveis",
-    "papel",
-    "papelão"
+    "Cola",
+    "Tesouras infantis",
+    "Papel colorido",
+    "Massinha de modelar",
+    "Objetos de diferentes texturas"
   ],
   "orientacoes_gerais": [
-    "Organizar o espaço de forma que as crianças possam se movimentar livremente.",
+    "Organizar o espaço de forma que as crianças tenham fácil acesso aos materiais.",
     "Estimular a participação de todas as crianças, respeitando seus ritmos e habilidades.",
-    "Fazer rodízio nos grupos para promover a interação entre todas as crianças."
+    "Promover um ambiente seguro e acolhedor para as atividades."
   ],
   "status_revisao": "aprovado_com_ressalvas",
-  "parecer_geral": "O planejamento apresenta uma proposta coerente e adequada para a faixa etária de 4 anos, com atividades que promovem o desenvolvimento da coordenação motora fina e ampla. A sequência semanal é bem estruturada, permitindo uma progressão lógica das aprendizagens. No entanto, algumas atividades carecem de cuidados adicionais de segurança e as orientações de uso dos materiais de apoio precisam ser mais específicas. As adaptações para inclusão são pertinentes, mas poderiam ser mais detalhadas em algumas atividades.",
-  "avaliacao_pedagogica": "O planejamento está alinhado com o tema \"Animais\" e os objetivos de aprendizagem propostos. As atividades diárias estão coerentes com os objetivos gerais e específicos, promovendo a coordenação motora e a criatividade. A progressão pedagógica entre os dias é adequada, com uma diversidade de experiências que envolvem tanto a manipulação de materiais quanto a expressão corporal. O quinto dia integra as aprendizagens de forma eficaz, permitindo que as crianças apresentem suas criações. Contudo, é importante garantir que as atividades sejam seguras e que as adaptações para inclusão sejam efetivas.",
+  "parecer_geral": "O planejamento apresenta uma proposta pedagógica coerente e adequada para a faixa etária da Educação Infantil. As atividades estão bem alinhadas com os objetivos de aprendizagem e promovem uma progressão adequada ao longo da semana. No entanto, algumas atividades podem ser aprimoradas em relação à segurança e inclusão, especialmente no que diz respeito ao uso de materiais e à supervisão durante as atividades. Os materiais de apoio são relevantes e complementam as atividades, mas é importante garantir que todos os recursos estejam disponíveis e acessíveis.",
+  "avaliacao_pedagogica": "O planejamento está bem estruturado, com um objetivo geral claro que se alinha aos objetivos específicos. As atividades propostas são adequadas à escolaridade e à turma, promovendo a interação social e a criatividade. A progressão pedagógica entre os dias é coerente, começando com atividades de colagem e movimento, passando pela criação de formas e exploração sensorial, e culminando em um mural coletivo que integra as aprendizagens. As experiências de aprendizagem são diversas e permitem que as crianças explorem diferentes aspectos do tema. No entanto, é importante garantir que as adaptações de inclusão sejam efetivas e que todos os alunos possam participar plenamente.",
   "pontos_atencao": [
-    "Reforçar os cuidados de segurança, especialmente no uso de tesouras e na supervisão das atividades.",
-    "Detalhar mais as adaptações de inclusão para garantir a participação de todas as crianças.",
-    "Especificar melhor as orientações de uso dos materiais de apoio para facilitar a execução das atividades."
+    "Verificar a segurança das tesouras e supervisionar o uso da cola na atividade de colagem.",
+    "Garantir que o espaço esteja livre de objetos que possam causar quedas durante a atividade de movimento.",
+    "Supervisionar o uso da massinha para evitar que as crianças coloquem na boca.",
+    "Verificar se os objetos utilizados na exploração sensorial são seguros e não apresentam riscos de engasgo ou cortes."
   ],
   "dias": [
     {
       "dia": 1,
       "atividade": {
         "dia": 1,
-        "titulo": "Explorando os Animais com Materiais Recicláveis",
-        "objetivo": "Desenvolver a coordenação motora fina através da manipulação de materiais recicláveis.",
-        "descricao": "As crianças irão explorar diferentes materiais recicláveis e criar representações de animais. Elas poderão escolher os materiais que mais gostam e usar a criatividade para montar seus animais. Essa atividade permite que as crianças desenvolvam a coordenação motora fina ao recortar, colar e montar os materiais.",
-        "intencao_pedagogica": "A atividade foi escolhida para estimular a criatividade e a coordenação motora fina das crianças, permitindo que elas manipulem diferentes texturas e formas. Além disso, a exploração de materiais recicláveis promove a consciência ambiental desde cedo.",
+        "titulo": "Colagem de Formas e Cores",
+        "objetivo": "Reconhecer e nomear diferentes cores e formas geométricas.",
+        "descricao": "As crianças irão explorar papéis coloridos de diferentes formas geométricas (círculos, quadrados, triângulos) e criar uma colagem em um grande papel. Elas poderão escolher as formas e as cores que desejam usar, colando-as de maneira livre.",
+        "intencao_pedagogica": "Essa atividade favorece a coordenação motora fina, pois as crianças manipulam os papéis e utilizam a cola. Além disso, promove o reconhecimento de cores e formas, estimulando a criatividade e a expressão individual.",
         "campo_experiencia_bncc": "Traços, sons, cores e formas",
         "componente_curricular": null,
-        "duracao_minutos": 60,
+        "duracao_minutos": 40,
         "materiais": [
-          "materiais recicláveis",
-          "tesoura",
-          "cola",
-          "canetinhas"
+          "Papéis coloridos de diferentes formas geométricas",
+          "Cola",
+          "Tesouras infantis",
+          "Pincéis",
+          "Lápis de cor"
         ],
         "etapas_execucao": [
-          "Preparar uma mesa com os materiais recicláveis disponíveis.",
-          "Explicar para as crianças que elas irão criar animais usando os materiais que escolherem.",
-          "Orientar as crianças a recortar, colar e montar seus animais, ajudando quando necessário."
+          "Preparar o espaço com mesas e materiais dispostos para fácil acesso.",
+          "Apresentar as formas geométricas e as cores para as crianças, explicando como podem usá-las na colagem.",
+          "Orientar as crianças a escolherem as formas e as cores que desejam usar e a colá-las no papel grande."
         ],
         "cuidados_seguranca": [
-          "Supervisionar o uso da tesoura para evitar cortes acidentais."
+          "Verificar se as tesouras são apropriadas para uso infantil e estão em boas condições.",
+          "Supervisionar o uso da cola para evitar excessos e sujeira."
         ],
         "adaptacoes_inclusao": [
-          "Oferecer materiais com diferentes texturas e tamanhos para facilitar a manipulação."
+          "Oferecer formas geométricas já recortadas para crianças que tenham dificuldade em manusear a tesoura.",
+          "Permitir que as crianças que não conseguem colar sozinhas recebam ajuda de um colega ou do professor."
         ]
       },
       "recursos": {
         "dia": 1,
         "imagens": [
           {
-            "descricao": "Uma mesa cheia de materiais recicláveis coloridos, como garrafas plásticas, papelão e papel colorido, com crianças ao redor explorando e criando animais.",
-            "prompt_geracao": "Crie uma ilustração educativa infantil em estilo digital, mostrando uma mesa cheia de materiais recicláveis coloridos, como garrafas plásticas, papelão e papel colorido. Inclua crianças de diversas etnias ao redor da mesa, explorando e criando animais com os materiais. O ambiente deve ser alegre e convidativo, com cores vibrantes e formas simples, adequado para crianças de 4 anos.",
-            "texto_alternativo": "Crianças explorando materiais recicláveis em uma mesa, criando representações de animais.",
-            "legenda": "Explorando os materiais recicláveis para criar animais.",
+            "descricao": "Uma colagem colorida feita por crianças, com formas geométricas como círculos, quadrados e triângulos em um grande papel. As formas estão dispostas de maneira criativa e alegre, refletindo a diversidade de cores.",
+            "prompt_geracao": "Crie uma ilustração educativa infantil em estilo digital, mostrando uma colagem colorida com formas geométricas (círculos, quadrados, triângulos) em um grande papel. As formas devem ser reconhecíveis, com cores vibrantes e disposição criativa. O fundo deve ser claro e alegre, adequado para crianças pequenas. Não inclua palavras ou marcas na imagem.",
+            "texto_alternativo": "Colagem colorida com formas geométricas feitas por crianças, incluindo círculos, quadrados e triângulos.",
+            "legenda": "Colagem de formas geométricas e cores feitas pelas crianças.",
             "imagem_url": null
           }
         ],
         "musicas": [
           {
-            "titulo": "A Música dos Animais",
-            "descricao": "Uma canção divertida que fala sobre diferentes animais e seus sons, incentivando as crianças a imitarem os sons dos animais.",
-            "finalidade_pedagogica": "Estimula a linguagem oral e a identificação de diferentes animais.",
+            "titulo": "A Dança das Cores",
+            "descricao": "Uma música animada que fala sobre cores e formas, incentivando as crianças a dançar e se movimentar.",
+            "finalidade_pedagogica": "Estimula a coordenação motora e a interação social durante a atividade de colagem.",
             "url": null
           }
         ],
         "videos": [
           {
-            "titulo": "Animais e Seus Sons",
-            "descricao": "Um vídeo educativo que apresenta diferentes animais e os sons que eles fazem, promovendo a interação das crianças.",
-            "finalidade_pedagogica": "Ajuda as crianças a reconhecerem os sons dos animais e a desenvolverem a escuta ativa.",
+            "titulo": "Explorando Cores e Formas",
+            "descricao": "Um vídeo educativo que apresenta diferentes cores e formas geométricas de maneira divertida e interativa.",
+            "finalidade_pedagogica": "Ajuda as crianças a reconhecerem e nomearem cores e formas geométricas antes da atividade de colagem.",
             "duracao_minutos": 5,
             "url": null
           }
         ],
         "orientacoes_uso": [
-          "Apresente a ilustração antes de iniciar a atividade para estimular a curiosidade das crianças.",
-          "Utilize a música para criar um momento de interação, onde as crianças imitam os sons dos animais.",
-          "Reproduza o vídeo após a atividade para reforçar o aprendizado sobre os animais."
+          "Apresente a ilustração da colagem antes de iniciar a atividade, estimulando a conversa sobre as formas e cores.",
+          "Utilize a música \"A Dança das Cores\" para animar o ambiente enquanto as crianças trabalham na colagem.",
+          "Reproduza o vídeo \"Explorando Cores e Formas\" para introduzir o tema antes da atividade."
         ]
       },
       "observacoes_revisao": [
-        "A supervisão do uso da tesoura deve ser rigorosa, garantindo que todas as crianças estejam seguras durante a atividade."
+        "As tesouras devem ser verificadas para garantir que são apropriadas para uso infantil e estão em boas condições.",
+        "Supervisionar o uso da cola para evitar excessos e sujeira."
       ]
     },
     {
       "dia": 2,
       "atividade": {
         "dia": 2,
-        "titulo": "Criando Animais de Papel",
-        "objetivo": "Estimular a coordenação motora fina e a criatividade ao criar animais com papel.",
-        "descricao": "As crianças irão utilizar papel para criar diferentes animais. Elas poderão desenhar, recortar e colar partes do corpo dos animais, desenvolvendo a coordenação motora fina. A atividade também pode incluir a pintura dos animais, estimulando a expressão artística.",
-        "intencao_pedagogica": "Essa atividade foi escolhida para aprofundar o desenvolvimento da coordenação motora fina e incentivar a criatividade das crianças. O uso do papel permite que elas explorem diferentes formas e cores, além de desenvolverem habilidades artísticas.",
-        "campo_experiencia_bncc": "Traços, sons, cores e formas",
+        "titulo": "Brincadeira das Formas em Movimento",
+        "objetivo": "Estimular a coordenação motora ampla e a interação social.",
+        "descricao": "As crianças participarão de uma brincadeira onde deverão imitar formas geométricas com seus corpos. Por exemplo, formar um triângulo, um quadrado ou um círculo. A atividade será acompanhada de músicas que incentivem o movimento.",
+        "intencao_pedagogica": "Essa atividade promove a coordenação motora ampla, além de incentivar a interação social entre as crianças, que devem trabalhar em grupo para formar as figuras geométricas.",
+        "campo_experiencia_bncc": "Corpo, gestos e movimentos",
         "componente_curricular": null,
-        "duracao_minutos": 60,
+        "duracao_minutos": 30,
         "materiais": [
-          "papel colorido",
-          "tesoura",
-          "cola",
-          "pincéis",
-          "tinta guache"
+          "Música animada",
+          "Espaço amplo para movimentação"
         ],
         "etapas_execucao": [
-          "Preparar o espaço com mesas e materiais de papel.",
-          "Explicar que as crianças irão criar animais de papel, podendo desenhar e recortar.",
-          "Orientar as crianças a pintar seus animais, ajudando com a colagem das partes."
+          "Organizar o espaço para que as crianças possam se movimentar livremente.",
+          "Explicar a atividade e demonstrar como formar as diferentes formas geométricas com o corpo.",
+          "Iniciar a música e incentivar as crianças a se movimentarem e formarem as figuras."
         ],
         "cuidados_seguranca": [
-          "Supervisionar o uso da tesoura e da tinta para evitar sujeira excessiva."
+          "Garantir que o espaço esteja livre de objetos que possam causar quedas ou acidentes.",
+          "Supervisionar as crianças durante a atividade para evitar colisões."
         ],
         "adaptacoes_inclusao": [
-          "Fornecer papel em tamanhos diferentes para facilitar o manuseio."
+          "Permitir que crianças que não consigam se movimentar de forma convencional possam participar de outras maneiras, como usando cadeiras ou se movimentando de forma mais lenta.",
+          "Oferecer apoio verbal e visual para crianças que precisem de mais tempo para entender a atividade."
         ]
       },
       "recursos": {
         "dia": 2,
         "imagens": [
           {
-            "descricao": "Crianças desenhando e recortando animais de papel colorido, com mesas cheias de papel e tintas ao fundo.",
-            "prompt_geracao": "Crie uma ilustração educativa infantil em estilo aquarela, mostrando crianças de diversas etnias desenhando e recortando animais de papel colorido em mesas. Inclua tintas e pincéis ao fundo, criando um ambiente artístico e alegre, adequado para crianças de 4 anos.",
-            "texto_alternativo": "Crianças criando animais de papel colorido em mesas com tintas e pincéis.",
-            "legenda": "Criando animais de papel.",
+            "descricao": "Crianças imitando formas geométricas com seus corpos em um espaço amplo, como triângulos, quadrados e círculos. A imagem deve transmitir movimento e interação entre as crianças.",
+            "prompt_geracao": "Crie uma ilustração educativa infantil em estilo aquarela, mostrando crianças imitando formas geométricas (triângulos, quadrados, círculos) com seus corpos em um espaço amplo. As crianças devem estar sorrindo e se divertindo, com cores vibrantes e um fundo claro. Não inclua palavras ou marcas na imagem.",
+            "texto_alternativo": "Crianças imitando formas geométricas com seus corpos em um espaço amplo.",
+            "legenda": "Brincadeira das formas em movimento.",
             "imagem_url": null
           }
         ],
         "musicas": [
           {
-            "titulo": "A Dança dos Animais",
-            "descricao": "Uma canção animada que incentiva as crianças a dançarem e se movimentarem como diferentes animais.",
-            "finalidade_pedagogica": "Estimula a expressão corporal e a coordenação motora ampla.",
+            "titulo": "Movimento das Formas",
+            "descricao": "Uma música animada que incentiva as crianças a se moverem e imitarem formas geométricas.",
+            "finalidade_pedagogica": "Estimula a coordenação motora ampla e a interação social durante a atividade de movimento.",
             "url": null
           }
         ],
         "videos": [
           {
-            "titulo": "Como Fazer Animais de Papel",
-            "descricao": "Um vídeo passo a passo que ensina como criar animais de papel, mostrando diferentes técnicas de recorte e colagem.",
-            "finalidade_pedagogica": "Ajuda as crianças a entenderem o processo de criação de animais de papel, estimulando a criatividade.",
-            "duracao_minutos": 7,
+            "titulo": "Formas em Movimento",
+            "descricao": "Um vídeo que mostra crianças se movendo e imitando formas geométricas, incentivando a participação ativa.",
+            "finalidade_pedagogica": "Ajuda as crianças a entenderem como imitar formas com seus corpos de maneira divertida.",
+            "duracao_minutos": 4,
             "url": null
           }
         ],
         "orientacoes_uso": [
-          "Mostre a ilustração antes da atividade para inspirar as crianças na criação dos animais.",
-          "Utilize a música para animar o ambiente enquanto as crianças trabalham em suas criações.",
-          "Reproduza o vídeo para mostrar diferentes maneiras de criar animais de papel, incentivando a criatividade."
+          "Apresente a ilustração antes da atividade para que as crianças visualizem como podem imitar as formas.",
+          "Utilize a música \"Movimento das Formas\" para animar a atividade e incentivar o movimento.",
+          "Reproduza o vídeo \"Formas em Movimento\" para inspirar as crianças antes de começarem a imitar as formas."
         ]
       },
       "observacoes_revisao": [
-        "A supervisão do uso da tesoura e da tinta deve ser reforçada para evitar acidentes e sujeira excessiva."
+        "Garantir que o espaço esteja livre de objetos que possam causar quedas ou acidentes durante a atividade de movimento."
       ]
     },
     {
       "dia": 3,
       "atividade": {
         "dia": 3,
-        "titulo": "Imitando os Animais",
-        "objetivo": "Desenvolver a coordenação motora ampla através da imitação de movimentos de animais.",
-        "descricao": "As crianças irão participar de um jogo onde imitam os movimentos de diferentes animais. O professor irá chamar um animal e as crianças deverão imitar seus movimentos, como pular como um sapo ou rastejar como uma cobra. Essa atividade promove o movimento e a expressão corporal.",
-        "intencao_pedagogica": "A atividade foi escolhida para estimular a coordenação motora ampla e a expressão corporal das crianças. A imitação de movimentos de animais é uma forma divertida de trabalhar o corpo e a criatividade.",
-        "campo_experiencia_bncc": "Corpo, gestos e movimentos",
+        "titulo": "Criando Nossas Formas",
+        "objetivo": "Estimular a criatividade e o reconhecimento de formas geométricas.",
+        "descricao": "As crianças irão criar suas próprias formas geométricas utilizando massinha de modelar. Elas poderão fazer diferentes figuras e depois apresentar suas criações para os colegas.",
+        "intencao_pedagogica": "Essa atividade estimula a criatividade e a coordenação motora fina, além de promover a interação social ao compartilhar as criações com os colegas.",
+        "campo_experiencia_bncc": "Traços, sons, cores e formas",
         "componente_curricular": null,
-        "duracao_minutos": 45,
+        "duracao_minutos": 40,
         "materiais": [
-          "espaço livre para movimentação"
+          "Massinha de modelar de várias cores",
+          "Placas de papel para apoio"
         ],
         "etapas_execucao": [
-          "Preparar um espaço amplo para as crianças se movimentarem.",
-          "Explicar que elas irão imitar os movimentos de diferentes animais que o professor irá chamar.",
-          "Iniciar o jogo, chamando os animais e incentivando as crianças a se movimentarem."
+          "Distribuir a massinha de modelar para as crianças e explicar que elas poderão criar formas geométricas.",
+          "Orientar as crianças a moldarem suas figuras e, ao final, apresentar suas criações para o grupo."
         ],
         "cuidados_seguranca": [
-          "Garantir que o espaço esteja livre de objetos que possam causar quedas."
+          "Verificar se a massinha é atóxica e segura para uso infantil.",
+          "Supervisionar o uso da massinha para evitar que as crianças coloquem na boca."
         ],
         "adaptacoes_inclusao": [
-          "Permitir que as crianças escolham o animal que querem imitar, respeitando suas preferências."
+          "Oferecer massinhas com diferentes texturas para crianças que possam ter dificuldades motoras.",
+          "Permitir que crianças que não consigam moldar sozinhas trabalhem em duplas ou em pequenos grupos."
         ]
       },
       "recursos": {
         "dia": 3,
         "imagens": [
           {
-            "descricao": "Crianças em um espaço amplo imitando os movimentos de diferentes animais, como sapos e cobras, com expressões alegres.",
-            "prompt_geracao": "Crie uma ilustração educativa infantil em estilo digital, mostrando crianças de diversas etnias em um espaço amplo, imitando os movimentos de diferentes animais, como sapos e cobras. As crianças devem estar se divertindo e expressando alegria, com cores vibrantes e formas simples, adequado para crianças de 4 anos.",
-            "texto_alternativo": "Crianças imitando os movimentos de diferentes animais em um espaço amplo.",
-            "legenda": "Imitando os movimentos dos animais.",
+            "descricao": "Crianças moldando formas geométricas com massinha de modelar em uma mesa. As figuras devem ser variadas e coloridas, mostrando a criatividade das crianças.",
+            "prompt_geracao": "Crie uma ilustração educativa infantil em estilo digital, mostrando crianças moldando formas geométricas (círculos, quadrados, triângulos) com massinha de modelar em uma mesa. As figuras devem ser coloridas e variadas, com um ambiente alegre e convidativo. Não inclua palavras ou marcas na imagem.",
+            "texto_alternativo": "Crianças moldando formas geométricas com massinha de modelar em uma mesa.",
+            "legenda": "Criando nossas formas com massinha de modelar.",
             "imagem_url": null
           }
         ],
         "musicas": [
           {
-            "titulo": "Vamos Imitar os Animais",
-            "descricao": "Uma canção interativa que convida as crianças a imitarem os movimentos de diferentes animais enquanto dançam.",
-            "finalidade_pedagogica": "Estimula a coordenação motora ampla e a expressão corporal.",
+            "titulo": "Música da Criatividade",
+            "descricao": "Uma canção que estimula a criatividade e o uso de massinha de modelar, incentivando as crianças a se expressarem.",
+            "finalidade_pedagogica": "Ajuda a criar um ambiente lúdico e criativo durante a atividade de modelagem.",
             "url": null
           }
         ],
         "videos": [
           {
-            "titulo": "Movimentos dos Animais",
-            "descricao": "Um vídeo que mostra diferentes animais e seus movimentos, incentivando as crianças a imitarem.",
-            "finalidade_pedagogica": "Ajuda as crianças a aprenderem sobre os movimentos dos animais de forma divertida.",
+            "titulo": "Modelando Formas",
+            "descricao": "Um vídeo que mostra crianças criando formas com massinha de modelar, incentivando a criatividade e a interação.",
+            "finalidade_pedagogica": "Inspira as crianças a moldarem suas próprias formas e a compartilharem com os colegas.",
             "duracao_minutos": 6,
             "url": null
           }
         ],
         "orientacoes_uso": [
-          "Apresente a ilustração antes da atividade para motivar as crianças a se movimentarem como os animais.",
-          "Utilize a música para criar um ambiente animado enquanto as crianças imitam os movimentos dos animais.",
-          "Reproduza o vídeo para mostrar os movimentos dos animais, incentivando as crianças a imitarem."
+          "Apresente a ilustração antes da atividade para inspirar as crianças sobre o que podem criar com a massinha.",
+          "Utilize a música \"Música da Criatividade\" para criar um ambiente divertido enquanto as crianças modelam.",
+          "Reproduza o vídeo \"Modelando Formas\" para mostrar exemplos de como criar formas com massinha."
         ]
       },
       "observacoes_revisao": [
-        "Garantir que o espaço esteja livre de objetos que possam causar quedas durante a atividade de imitação dos movimentos."
+        "Verificar se a massinha é atóxica e segura para uso infantil.",
+        "Supervisionar o uso da massinha para evitar que as crianças coloquem na boca."
       ]
     },
     {
       "dia": 4,
       "atividade": {
         "dia": 4,
-        "titulo": "Construindo um Habitat para os Animais",
-        "objetivo": "Fomentar a socialização e o trabalho em equipe ao construir um habitat para os animais criados.",
-        "descricao": "As crianças irão trabalhar em grupos para construir um habitat para os animais que criaram nos dias anteriores. Elas poderão usar papel, papelão e outros materiais recicláveis para criar o ambiente dos animais. Essa atividade promove a colaboração e a criatividade.",
-        "intencao_pedagogica": "A atividade foi escolhida para promover a socialização e o trabalho em equipe, além de integrar as aprendizagens da semana. A construção do habitat permite que as crianças apliquem o que aprenderam sobre os animais e seus ambientes.",
-        "campo_experiencia_bncc": "O eu, o outro e o nós",
+        "titulo": "Explorando Cores e Texturas",
+        "objetivo": "Desenvolver a percepção visual e a classificação de objetos por cores e formas.",
+        "descricao": "As crianças irão explorar diferentes objetos de várias cores e texturas, classificando-os em grupos de acordo com suas características. Essa atividade será realizada em um espaço ao ar livre, se possível.",
+        "intencao_pedagogica": "Essa atividade favorece a investigação e a percepção sensorial, permitindo que as crianças observem e comparem diferentes objetos, desenvolvendo habilidades de classificação e organização.",
+        "campo_experiencia_bncc": "Espaços, tempos, quantidades, relações e transformações",
         "componente_curricular": null,
-        "duracao_minutos": 60,
+        "duracao_minutos": 30,
         "materiais": [
-          "papelão",
-          "papel",
-          "materiais recicláveis",
-          "tesoura",
-          "cola"
+          "Objetos de diferentes cores e texturas (tecidos, brinquedos, materiais recicláveis)",
+          "Caixas ou cestos para classificação"
         ],
         "etapas_execucao": [
-          "Dividir as crianças em grupos e explicar que elas irão construir um habitat para os animais.",
-          "Distribuir os materiais e orientar as crianças a trabalharem juntas na construção.",
-          "Acompanhar e ajudar os grupos durante a atividade."
+          "Preparar o espaço com os objetos dispostos em diferentes áreas.",
+          "Orientar as crianças a explorarem os objetos e a classificá-los de acordo com cores e texturas."
         ],
         "cuidados_seguranca": [
-          "Supervisionar o uso da tesoura e garantir que as crianças não se machuquem durante a construção."
+          "Verificar se os objetos são seguros e não apresentam riscos de engasgo ou cortes.",
+          "Supervisionar a exploração para garantir que as crianças não coloquem objetos na boca."
         ],
         "adaptacoes_inclusao": [
-          "Formar grupos com crianças que tenham habilidades complementares para facilitar a colaboração."
+          "Oferecer objetos de diferentes tamanhos e texturas para atender às necessidades de todas as crianças.",
+          "Permitir que crianças que não consigam classificar sozinhas trabalhem em duplas ou recebam apoio do professor."
         ]
       },
       "recursos": {
         "dia": 4,
         "imagens": [
           {
-            "descricao": "Crianças trabalhando em grupos para construir um habitat para os animais, usando papelão e materiais recicláveis, com expressões de colaboração.",
-            "prompt_geracao": "Crie uma ilustração educativa infantil em estilo aquarela, mostrando crianças de diversas etnias trabalhando em grupos para construir um habitat para os animais, utilizando papelão e materiais recicláveis. As crianças devem estar colaborando e se divertindo, com um ambiente alegre e colorido, adequado para crianças de 4 anos.",
-            "texto_alternativo": "Crianças construindo um habitat para os animais com papelão e materiais recicláveis.",
-            "legenda": "Construindo um habitat para os animais.",
+            "descricao": "Crianças explorando diferentes objetos de várias cores e texturas em um espaço ao ar livre, classificando-os em grupos. A imagem deve mostrar a interação e a curiosidade das crianças.",
+            "prompt_geracao": "Crie uma ilustração educativa infantil em estilo aquarela, mostrando crianças explorando objetos de diferentes cores e texturas em um espaço ao ar livre. As crianças devem estar interagindo e classificando os objetos, com um ambiente alegre e colorido. Não inclua palavras ou marcas na imagem.",
+            "texto_alternativo": "Crianças explorando e classificando objetos de várias cores e texturas em um espaço ao ar livre.",
+            "legenda": "Explorando cores e texturas.",
             "imagem_url": null
           }
         ],
         "musicas": [
           {
-            "titulo": "A Canção da Amizade",
-            "descricao": "Uma canção que fala sobre trabalhar em equipe e a importância da amizade, incentivando a colaboração.",
-            "finalidade_pedagogica": "Promove a socialização e o trabalho em equipe.",
+            "titulo": "Canção das Cores",
+            "descricao": "Uma música que fala sobre cores e texturas, incentivando as crianças a explorarem e classificarem objetos.",
+            "finalidade_pedagogica": "Estimula a percepção visual e a curiosidade durante a atividade de exploração.",
             "url": null
           }
         ],
         "videos": [
           {
-            "titulo": "Construindo Habitats",
-            "descricao": "Um vídeo que mostra como diferentes animais vivem em seus habitats, inspirando as crianças a criar os seus.",
-            "finalidade_pedagogica": "Ajuda as crianças a entenderem a importância dos habitats para os animais.",
+            "titulo": "Explorando Texturas",
+            "descricao": "Um vídeo que apresenta diferentes texturas e cores, incentivando a exploração sensorial.",
+            "finalidade_pedagogica": "Ajuda as crianças a identificarem e classificarem objetos por cores e texturas.",
             "duracao_minutos": 5,
             "url": null
           }
         ],
         "orientacoes_uso": [
-          "Mostre a ilustração antes da atividade para inspirar as crianças na construção do habitat.",
-          "Utilize a música para criar um ambiente colaborativo enquanto as crianças trabalham em grupo.",
-          "Reproduza o vídeo para mostrar como os animais vivem em seus habitats, incentivando a criatividade."
+          "Apresente a ilustração antes da atividade para estimular a curiosidade das crianças sobre os objetos que irão explorar.",
+          "Utilize a música \"Canção das Cores\" para criar um ambiente animado durante a exploração.",
+          "Reproduza o vídeo \"Explorando Texturas\" para introduzir o tema e incentivar a observação dos objetos."
         ]
       },
       "observacoes_revisao": [
-        "Supervisionar o uso da tesoura e garantir que as crianças não se machuquem durante a construção do habitat."
+        "Verificar se os objetos são seguros e não apresentam riscos de engasgo ou cortes.",
+        "Supervisionar a exploração para garantir que as crianças não coloquem objetos na boca."
       ]
     },
     {
       "dia": 5,
       "atividade": {
         "dia": 5,
-        "titulo": "Apresentação dos Animais e Habitats",
-        "objetivo": "Consolidar as aprendizagens da semana através da apresentação dos animais e habitats criados.",
-        "descricao": "As crianças irão apresentar os animais e habitats que criaram durante a semana. Cada grupo terá a oportunidade de mostrar seu trabalho e explicar sobre os animais que criaram e como é o habitat deles. Essa atividade promove a comunicação e a expressão oral.",
-        "intencao_pedagogica": "A atividade foi escolhida para consolidar as aprendizagens da semana, permitindo que as crianças compartilhem suas criações e desenvolvam habilidades de comunicação. A apresentação em grupo também fortalece a confiança e a autoestima.",
-        "campo_experiencia_bncc": "Escuta, fala, pensamento e imaginação",
+        "titulo": "Mural Coletivo de Cores e Formas",
+        "objetivo": "Consolidar o aprendizado da semana por meio da colaboração e comunicação.",
+        "descricao": "As crianças irão criar um mural coletivo utilizando as produções da semana (colagens, formas modeladas, desenhos). Elas irão colar suas criações em um grande papel ou mural, compartilhando suas experiências e aprendizados.",
+        "intencao_pedagogica": "Essa atividade promove a colaboração e a comunicação entre as crianças, além de permitir que elas revisitem e compartilhem o que aprenderam ao longo da semana.",
+        "campo_experiencia_bncc": "O eu, o outro e o nós",
         "componente_curricular": null,
-        "duracao_minutos": 60,
+        "duracao_minutos": 50,
         "materiais": [
-          "animais e habitats criados durante a semana"
+          "Produções da semana (colagens, formas modeladas)",
+          "Papel grande ou mural",
+          "Cola",
+          "Fita adesiva"
         ],
         "etapas_execucao": [
-          "Organizar um espaço para as apresentações.",
-          "Explicar que cada grupo irá apresentar seu animal e habitat.",
-          "Iniciar as apresentações, incentivando as crianças a falarem sobre suas criações."
+          "Preparar o espaço com o mural ou papel grande fixado na parede.",
+          "Orientar as crianças a colarem suas produções no mural e a falarem sobre o que fizeram durante a semana."
         ],
         "cuidados_seguranca": [
-          "Garantir que o espaço esteja organizado para evitar acidentes durante as apresentações."
+          "Verificar se os materiais utilizados são seguros e adequados para a faixa etária.",
+          "Supervisionar o uso da cola e da fita adesiva para evitar excessos."
         ],
         "adaptacoes_inclusao": [
-          "Permitir que as crianças que se sentirem mais tímidas apresentem em duplas ou grupos menores."
+          "Permitir que crianças que não consigam colar sozinhas recebam ajuda de um colega ou do professor.",
+          "Oferecer diferentes tipos de materiais para que todas as crianças possam participar de acordo com suas habilidades."
         ]
       },
       "recursos": {
         "dia": 5,
         "imagens": [
           {
-            "descricao": "Crianças apresentando seus animais e habitats criados, com expressões de orgulho e alegria, em um espaço organizado para as apresentações.",
-            "prompt_geracao": "Crie uma ilustração educativa infantil em estilo digital, mostrando crianças de diversas etnias apresentando seus animais e habitats criados em um espaço organizado. As crianças devem estar expressando orgulho e alegria, com um ambiente colorido e acolhedor, adequado para crianças de 4 anos.",
-            "texto_alternativo": "Crianças apresentando seus animais e habitats criados em um espaço organizado.",
-            "legenda": "Apresentação dos animais e habitats.",
+            "descricao": "Crianças colando suas produções em um mural coletivo, compartilhando experiências e aprendizados. A imagem deve mostrar a colaboração e a alegria das crianças ao trabalharem juntas.",
+            "prompt_geracao": "Crie uma ilustração educativa infantil em estilo digital, mostrando crianças colando suas produções (colagens, formas modeladas) em um mural coletivo. As crianças devem estar sorrindo e interagindo, com um ambiente alegre e colorido. Não inclua palavras ou marcas na imagem.",
+            "texto_alternativo": "Crianças colando suas produções em um mural coletivo, compartilhando experiências.",
+            "legenda": "Mural coletivo de cores e formas.",
             "imagem_url": null
           }
         ],
         "musicas": [
           {
-            "titulo": "A Música da Apresentação",
-            "descricao": "Uma canção que celebra a criatividade e a apresentação, incentivando as crianças a se expressarem.",
-            "finalidade_pedagogica": "Estimula a comunicação e a expressão oral.",
+            "titulo": "Canção da Amizade",
+            "descricao": "Uma música que fala sobre colaboração e amizade, incentivando as crianças a trabalharem juntas.",
+            "finalidade_pedagogica": "Promove a colaboração e a comunicação durante a atividade de mural coletivo.",
             "url": null
           }
         ],
         "videos": [
           {
-            "titulo": "Apresentações de Animais",
-            "descricao": "Um vídeo que mostra crianças apresentando seus trabalhos, incentivando a expressão e a comunicação.",
-            "finalidade_pedagogica": "Ajuda as crianças a desenvolverem habilidades de apresentação e comunicação.",
+            "titulo": "Compartilhando Criações",
+            "descricao": "Um vídeo que mostra crianças compartilhando suas produções artísticas, incentivando a comunicação e a colaboração.",
+            "finalidade_pedagogica": "Ajuda as crianças a refletirem sobre suas experiências e a valorizarem o trabalho em grupo.",
             "duracao_minutos": 4,
             "url": null
           }
         ],
         "orientacoes_uso": [
-          "Apresente a ilustração antes das apresentações para motivar as crianças a se expressarem.",
-          "Utilize a música para criar um ambiente acolhedor durante as apresentações.",
-          "Reproduza o vídeo para mostrar exemplos de apresentações, incentivando as crianças a se comunicarem."
+          "Apresente a ilustração antes da atividade para inspirar as crianças sobre como podem colaborar no mural.",
+          "Utilize a música \"Canção da Amizade\" para criar um ambiente acolhedor e colaborativo durante a atividade.",
+          "Reproduza o vídeo \"Compartilhando Criações\" para incentivar as crianças a falarem sobre suas produções e experiências."
         ]
       },
       "observacoes_revisao": [
-        "Organizar o espaço de forma a evitar acidentes durante as apresentações, garantindo que todas as crianças tenham espaço para se movimentar."
+        "Verificar se os materiais utilizados são seguros e adequados para a faixa etária.",
+        "Supervisionar o uso da cola e da fita adesiva para evitar excessos."
       ]
     }
   ]

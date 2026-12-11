@@ -6,6 +6,9 @@ from pydantic import BaseModel
 from .workflow import intake_graph
 from .planning.planning_workflow import planning_graph
 
+from ..observability.context import contexto_execucao
+from ..observability.logger import logger
+from ..observability.metrics import medir_execucao
 
 # ============================================================
 # SERIALIZACAO DOS RESULTADOS
@@ -26,12 +29,73 @@ def serializar_resultado(valor: Any) -> Any:
 # PROCESSAMENTO INTEGRADO DO POMORA
 # ============================================================
 
+
 def processar_mensagem_pomora(
     mensagem: str,
     thread_id: str,
 ) -> dict[str, Any]:
     """
-    Executa o fluxo completo do POMORA.
+    Executa o workflow com contexto de observabilidade.
+    """
+
+    if not mensagem or not mensagem.strip():
+        raise ValueError("A mensagem do usuário não pode estar vazia.")
+
+    if not thread_id or not thread_id.strip():
+        raise ValueError("O thread_id é obrigatório.")
+
+    with contexto_execucao(thread_id):
+
+        logger.info(
+            "Iniciando execução do POMORA",
+            extra={"event": "workflow_started"},
+        )
+
+        try:
+            with medir_execucao("pomora_workflow"):
+                resultado = _processar_mensagem_pomora(
+                    mensagem=mensagem,
+                    thread_id=thread_id,
+                )
+
+            logger.info(
+                "Execução do POMORA concluída",
+                extra={
+                    "event": "workflow_completed",
+                    "status": "success",
+                },
+            )
+
+            return resultado
+
+        except Exception:
+            logger.exception(
+                "Erro durante a execução do POMORA",
+                extra={
+                    "event": "workflow_failed",
+                    "status": "error",
+                },
+            )
+            raise
+
+        except Exception:
+            logger.exception(
+                "Erro durante a execução do POMORA",
+                extra={
+                    "event": "workflow_failed",
+                    "status": "error",
+                },
+            )
+            raise
+
+def _processar_mensagem_pomora(
+    mensagem: str,
+    thread_id: str,
+) -> dict[str, Any]:
+    """
+    Executa internamente o fluxo completo do POMORA.
+    
+    O contexto de observabilidade é gerenciado pela função pública.
 
     ETAPA 1:
         Recebe a mensagem do usuário e executa o grafo da Márcia.
@@ -53,12 +117,6 @@ def processar_mensagem_pomora(
     O thread_id permite manter a continuidade da conversa
     e recuperar o resultado de planejamento já concluído.
     """
-
-    if not mensagem or not mensagem.strip():
-        raise ValueError("A mensagem do usuário não pode estar vazia.")
-
-    if not thread_id or not thread_id.strip():
-        raise ValueError("O thread_id é obrigatório.")
 
     # --------------------------------------------------------
     # 1. EXECUCAO DO GRAFO DA MARCIA

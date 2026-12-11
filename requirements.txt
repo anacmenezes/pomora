@@ -21,3 +21,6 @@ numpy>=1.26,<3.0
 langchain-community>=0.4,<1.0
 langchain-text-splitters>=1.0,<2.0
 pypdf>=5.0,<7.0
+
+# Observability
+python-json-logger>=4.0,<5.0
