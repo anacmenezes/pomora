@@ -1,0 +1,22 @@
+
+services:
+  db:
+    image: postgres:16
+    container_name: generic_api_db
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: generic_api
+      POSTGRES_USER: api_user
+      POSTGRES_PASSWORD: _password2266
+    ports:
+      - "5435:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U api_user -d generic_api"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  postgres_data:

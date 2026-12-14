@@ -17,6 +17,7 @@ python-dotenv>=1.0,<2.0
 # Vector search
 faiss-cpu>=1.8,<2.0
 numpy>=1.26,<3.0
+
 # RAG document loading, splitting and vector store integrations
 langchain-community>=0.4,<1.0
 langchain-text-splitters>=1.0,<2.0
@@ -24,3 +25,16 @@ pypdf>=5.0,<7.0
 
 # Observability
 python-json-logger>=4.0,<5.0
+
+# Api
+
+fastapi
+uvicorn[standard]
+sqlalchemy>=2.0
+psycopg[binary]
+pydantic
+pydantic-settings
+python-dotenv
+alembic
+pytest
+httpx
